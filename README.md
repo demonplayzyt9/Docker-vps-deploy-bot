@@ -1,1 +1,0 @@
-# Docker-vps-deploy-bot
